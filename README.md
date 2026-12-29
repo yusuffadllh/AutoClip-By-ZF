@@ -500,14 +500,6 @@ On [OpenShorts Cloud](https://www.openshorts.app/) none of this is needed: paid 
 
 ---
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=mutonby/openshorts&type=Date)](https://star-history.com/#mutonby/openshorts&Date)
-
-## Contributions
-
-Contributions are welcome! Whether it's adding new AI models, improving the lip-sync pipeline, or building new features — feel free to open a PR.
-
 ## License
 
 MIT License for the core application — OpenShorts is yours to use, modify, and scale.
